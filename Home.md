@@ -1,1 +1,43 @@
-Welcome to the platform wiki!
+## Welcome to the Helium Platform Wiki
+
+### Models
+
+#### User Model
+**Time Zones**
+Coming soon ...
+
+##### UserProfile
+Coming soon ...
+
+##### UserSettings
+Coming soon ...
+
+#### ExternalCalendar Model
+Coming soon ...
+
+#### Attachment Model
+Coming soon ...
+
+#### CourseGroup Model
+Coming soon ...
+
+#### Course Model
+Coming soon ...
+
+#### Category Model
+Coming soon ...
+
+#### MaterialGroup Model
+Coming soon ...
+
+#### Material Model
+Coming soon ...
+
+#### Event Model
+Coming soon ...
+
+#### Homework Model
+Coming soon ...
+
+#### Reminder Model
+Coming soon ...
