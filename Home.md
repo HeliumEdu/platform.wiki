@@ -1,43 +1,55 @@
 ## Welcome to the Helium Platform Wiki
 
+### Choices
+**Time Zone Choices**
+TBD
+
+**Color Choices**
+TBD
+
+**MaterialStatus Choices**
+TBD
+
+**MaterialCondition Choices**
+TBD
+
 ### Models
 
 #### User Model
-**Time Zones**
-Coming soon ...
+TBD
 
 ##### UserProfile
-Coming soon ...
+TBD
 
 ##### UserSettings
-Coming soon ...
+TBD
 
 #### ExternalCalendar Model
-Coming soon ...
+TBD
 
 #### Attachment Model
-Coming soon ...
+TBD
 
 #### CourseGroup Model
-Coming soon ...
+TBD
 
 #### Course Model
-Coming soon ...
+TBD
 
 #### Category Model
-Coming soon ...
+TBD
 
 #### MaterialGroup Model
-Coming soon ...
+TBD
 
 #### Material Model
-Coming soon ...
+TBD
 
 #### Event Model
-Coming soon ...
+TBD
 
 #### Homework Model
-Coming soon ...
+TBD
 
 #### Reminder Model
-Coming soon ...
+TBD
