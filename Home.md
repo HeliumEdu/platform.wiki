@@ -138,3 +138,11 @@ A list of valid time zone slugs (which should be used as the key when setting a 
 |  5  | Used (Acceptable) |
 |  6  | Used (Poor)       |
 |  7  | Broken            |
+
+**Reminder Choices**
+
+| Key | Value    | 
+| --- | ---------|
+|  0  | Event    |
+|  1  | Homework |
+|  2  | Class    |
