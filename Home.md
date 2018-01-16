@@ -145,4 +145,5 @@ A list of valid time zone slugs (which should be used as the key when setting a 
 | --- | ---------|
 |  0  | Event    |
 |  1  | Homework |
-|  2  | Class    |
+|  2  | External |
+|  3  | Class    |
