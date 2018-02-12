@@ -1,6 +1,6 @@
 ## Helium Platform Documentation
 
-This is supplementary documentation in addition to the API documentation that is auto-generated alongside deployed code (available at /docs).
+This is supplementary documentation in addition to the API documentation that is auto-generated alongside deployed code (available at https://www.heliumedu.com/docs).
 
 ### Choices
 **Time Zone Choices**
